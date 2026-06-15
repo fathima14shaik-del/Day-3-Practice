@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC Semantic Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(to right, #4CAF50, #2E8B57);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-size: 18px;
+            padding: 10px 18px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        /* Sections */
+        section {
+            padding: 50px;
+        }
+
+        /* Article */
+        article {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+        }
+
+        article h2 {
+            color: #2E8B57;
+            margin-bottom: 15px;
+        }
+
+        article p {
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2E8B57;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC Website</h1>
+        <p>Learning Semantic Tags in HTML & CSS</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+
+        <article>
+            <h2>Home</h2>
+
+            <p>
+                Welcome to ABC Website. This webpage is created using semantic tags in HTML.
+                Semantic tags help organize the webpage properly and make websites professional.
+            </p>
+
+            <p>
+                In this webpage we used:
+            </p>
+
+            <ul style="margin-top:15px; margin-left:25px; line-height:2;">
+                <li>Header Tag</li>
+                <li>Navigation Tag</li>
+                <li>Section Tag</li>
+                <li>Article Tag</li>
+                <li>Footer Tag</li>
+            </ul>
+
+            <a href="#about" class="btn">Learn More</a>
+
+        </article>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <article>
+            <h2>About</h2>
+
+            <p>
+                This website is designed for beginners who are learning HTML and CSS.
+                Semantic tags improve readability and structure of webpages.
+            </p>
+
+            <p>
+                Using semantic elements makes websites easier for browsers and developers to understand.
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+
+        <article>
+            <h2>Services</h2>
+
+            <p>
+                Our website provides:
+            </p>
+
+            <ul style="margin-top:15px; margin-left:25px; line-height:2;">
+                <li>HTML Tutorials</li>
+                <li>CSS Designs</li>
+                <li>Website Layout Practice</li>
+                <li>Frontend Development Basics</li>
+            </ul>
+
+        </article>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <article>
+            <h2>Contact</h2>
+
+            <p>
+                Email: abcwebsite@gmail.com
+            </p>
+
+            <p>
+                Phone: +91 9876543210
+            </p>
+
+            <p>
+                Location: Vijayawada, Andhra Pradesh
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>

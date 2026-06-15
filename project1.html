@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- SEO META TAGS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- META TITLE -->
+    <title>NS Solutions | Professional IT Company Website</title>
+
+    <!-- META DESCRIPTION -->
+    <meta name="description"
+        content="NS Solutions is a professional IT company providing web development, app development, digital marketing, and cloud solutions.">
+
+    <meta name="keywords"
+        content="IT Company, Web Development, App Development, Digital Marketing">
+
+    <meta name="author" content="NS Solutions">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#f4f7fb;
+            color:#333;
+        }
+
+        /* HEADER */
+
+        header{
+            background:linear-gradient(to right,#0f172a,#2563eb);
+            padding:18px 50px;
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:white;
+            font-size:32px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#ffd700;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            height:95vh;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+
+            background-size:cover;
+            background-position:center;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+
+            color:white;
+            padding:20px;
+        }
+
+        .hero-content h1{
+            font-size:65px;
+            margin-bottom:20px;
+        }
+
+        .hero-content p{
+            font-size:22px;
+            margin-bottom:30px;
+            line-height:1.8;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#ffd700;
+            color:black;
+            padding:15px 35px;
+            border-radius:30px;
+            text-decoration:none;
+            font-weight:bold;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        /* COMMON SECTION */
+
+        section{
+            padding:80px 50px;
+        }
+
+        section h2{
+            text-align:center;
+            font-size:42px;
+            margin-bottom:20px;
+            color:#0f172a;
+        }
+
+        section p{
+            text-align:center;
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        /* SERVICES */
+
+        .services-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:30px;
+            margin-top:50px;
+        }
+
+        .service-box{
+            background:white;
+            padding:35px;
+            border-radius:18px;
+            text-align:center;
+            transition:0.4s;
+            box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .service-box:hover{
+            transform:translateY(-10px);
+        }
+
+        .service-box img{
+            width:80px;
+            margin-bottom:20px;
+        }
+
+        .service-box h3{
+            color:#2563eb;
+            margin-bottom:15px;
+            font-size:25px;
+        }
+
+        /* ABOUT */
+
+        .about{
+            background:#eaf1ff;
+        }
+
+        .about-container{
+            display:flex;
+            flex-wrap:wrap;
+            align-items:center;
+            gap:40px;
+            margin-top:40px;
+        }
+
+        .about-image img{
+            width:100%;
+            max-width:500px;
+            border-radius:20px;
+        }
+
+        .about-text{
+            flex:1;
+        }
+
+        .about-text h3{
+            font-size:35px;
+            margin-bottom:20px;
+            color:#0f172a;
+        }
+
+        .about-text p{
+            text-align:left;
+        }
+
+        /* VIDEO SECTION */
+
+        .video-section{
+            background:white;
+            text-align:center;
+        }
+
+        .video-section p{
+            margin-bottom:40px;
+        }
+
+        .video-container{
+            width:85%;
+            margin:auto;
+            border-radius:25px;
+            overflow:hidden;
+            box-shadow:0 8px 30px rgba(0,0,0,0.3);
+        }
+
+        .video-container iframe{
+            width:100%;
+            height:550px;
+            border:none;
+        }
+
+        /* CONTACT */
+
+        .contact-container{
+            display:flex;
+            flex-wrap:wrap;
+            gap:40px;
+            margin-top:40px;
+        }
+
+        .contact-info,
+        .contact-form{
+            flex:1;
+            background:white;
+            padding:35px;
+            border-radius:18px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-info h3,
+        .contact-form h3{
+            color:#2563eb;
+            margin-bottom:20px;
+        }
+
+        .contact-info p{
+            text-align:left;
+            margin-bottom:15px;
+        }
+
+        .contact-form input,
+        .contact-form textarea{
+            width:100%;
+            padding:14px;
+            margin-bottom:15px;
+            border-radius:10px;
+            border:1px solid #ccc;
+            font-size:16px;
+        }
+
+        .contact-form button{
+            background:#2563eb;
+            color:white;
+            padding:14px 30px;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+            font-size:17px;
+            transition:0.3s;
+        }
+
+        .contact-form button:hover{
+            background:#0f172a;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        footer p{
+            margin:10px 0;
+        }
+
+        .social-icons a{
+            text-decoration:none;
+            color:white;
+            font-size:25px;
+            margin:0 10px;
+            transition:0.3s;
+        }
+
+        .social-icons a:hover{
+            color:#ffd700;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:768px){
+
+            .hero-content h1{
+                font-size:40px;
+            }
+
+            .navbar{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .video-container{
+                width:100%;
+            }
+
+            .video-container iframe{
+                height:250px;
+            }
+
+            section{
+                padding:60px 20px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="navbar">
+
+            <div class="logo">
+                NS Solutions
+            </div>
+
+            <nav>
+
+                <ul>
+
+                    <li><a href="#home">Home</a></li>
+
+                    <li><a href="#services">Services</a></li>
+
+                    <li><a href="#about">About Us</a></li>
+
+                    <li><a href="#video">Video</a></li>
+
+                    <li><a href="#contact">Contact</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Welcome to NS Solutions</h1>
+
+            <p>
+                We create modern websites, mobile apps,
+                and digital business solutions for companies worldwide.
+            </p>
+
+            <a href="#services" class="btn">
+                Explore Services
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- COMPANY INTRODUCTION -->
+
+    <section>
+
+        <h2>Company Introduction</h2>
+
+        <p>
+            NS Solutions is a leading IT company providing
+            web development, app development, digital marketing,
+            UI/UX design, cloud services, and professional
+            software solutions with innovation and creativity.
+        </p>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section id="services">
+
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+            <div class="service-box">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png"
+                    alt="Web Development">
+
+                <h3>Web Development</h3>
+
+                <p>
+                    Modern responsive websites for startups and businesses.
+                </p>
+
+            </div>
+
+            <div class="service-box">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png"
+                    alt="App Development">
+
+                <h3>App Development</h3>
+
+                <p>
+                    Android and iOS applications with high performance.
+                </p>
+
+            </div>
+
+            <div class="service-box">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/1006/1006771.png"
+                    alt="Digital Marketing">
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    SEO, branding, and social media marketing solutions.
+                </p>
+
+            </div>
+
+            <div class="service-box">
+
+                <img src="https://cdn-icons-png.flaticon.com/512/4149/4149648.png"
+                    alt="Cloud Services">
+
+                <h3>Cloud Services</h3>
+
+                <p>
+                    Secure cloud hosting and scalable IT solutions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About Us</h2>
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+                    alt="Company Team Working">
+
+            </div>
+
+            <div class="about-text">
+
+                <h3>Innovative Technology Experts</h3>
+
+                <p>
+                    NS Solutions helps businesses grow digitally with
+                    advanced technologies, professional development,
+                    and innovative digital transformation services.
+                    Our mission is to provide high-quality IT services
+                    with customer satisfaction and business success.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO SECTION -->
+
+    <section class="video-section" id="video">
+
+        <h2>Company Presentation</h2>
+
+        <p>
+            Watch our professional company presentation video.
+        </p>
+
+        <div class="video-container">
+
+            <iframe
+                src="https://www.youtube.com/embed/7bM-iXFSsHg?autoplay=1&mute=1"
+                title="NS Solutions Company Video"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+
+    <section id="contact">
+
+        <h2>Contact Information</h2>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+
+                <h3>Get In Touch</h3>
+
+                <p>📍 Vijayawada, Andhra Pradesh, India</p>
+
+                <p>📞 +91 98765 43210</p>
+
+                <p>📧 info@nssolutions.com</p>
+
+                <p>🌐 www.nssolutions.com</p>
+
+            </div>
+
+            <div class="contact-form">
+
+                <h3>Send Message</h3>
+
+                <form>
+
+                    <input type="text"
+                        placeholder="Enter Your Name"
+                        required>
+
+                    <input type="email"
+                        placeholder="Enter Your Email"
+                        required>
+
+                    <textarea rows="5"
+                        placeholder="Write Your Message"></textarea>
+
+                    <button type="submit">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 NS Solutions. All Rights Reserved.
+        </p>
+
+        <div class="social-icons">
+
+            <a href="https://facebook.com" target="_blank">
+                🌐
+            </a>
+
+            <a href="https://instagram.com" target="_blank">
+                📷
+            </a>
+
+            <a href="https://linkedin.com" target="_blank">
+                💼
+            </a>
+
+            <a href="https://youtube.com" target="_blank">
+                ▶
+            </a>
+
+        </div>
+
+        <p>
+            Designed with ❤️ by NS Solutions Team
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
